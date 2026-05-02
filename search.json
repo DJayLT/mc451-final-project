@@ -1,0 +1,222 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Framing Engagement: A Content Analysis of Insomniac Events on Instagram",
+    "section": "",
+    "text": "1 Abstract\nThis study examines how Insomniac Events, a major electronic dance music event brand, structures Instagram posts to encourage audience engagement. Drawing on Framing Theory (Entman, 1993), this two-phase content analysis investigates the rhetorical and visual strategies brands use to prompt audience participation. Study 1 presents a qualitative content analysis of emergent patterns observed during immersion in the brand’s Instagram feed, identifying recurring themes in caption structure, visual format, and hashtag strategy. Study 2 presents a systematic quantitative content analysis of 75 posts coded across four variables: engagement framing type, visual content format, hashtag count, and comment count. Results indicate that question-based and emotional appeal framing are the most frequently used strategies, while incentive and giveaway posts generate the highest average comment counts. A chi-square test of independence revealed a statistically significant relationship between engagement framing strategy and comment count category. These findings suggest that framing choices meaningfully shape audience interaction on brand social media accounts, with implications for strategic communication in the entertainment industry.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Framing Engagement: A Content Analysis of Insomniac Events on Instagram</span>"
+    ]
+  },
+  {
+    "objectID": "01-literature-review.html",
+    "href": "01-literature-review.html",
+    "title": "2  Literature Review",
+    "section": "",
+    "text": "2.1 The Rise of Brand Social Media Communication\nSocial media platforms have fundamentally changed how organizations communicate with audiences. Instagram, in particular, has become a central tool for brand communication, offering a space where organizations can combine visual content, written captions, and hashtag strategies in a single post. Brands operating in the entertainment industry have been especially active on these platforms, using them not only to promote events but to build ongoing relationships with audiences between events. Understanding how brands structure these posts — and whether those structures actually drive engagement — has become an important question for both researchers and practitioners in strategic communication.\nPrior research has established that social media engagement is not random. Audiences respond differently depending on how content is presented, what emotional cues are embedded in captions, and what kind of participation the post invites (Goffman, 1974; Entman, 1993). Despite this, relatively little research has systematically examined how specific rhetorical framing strategies in brand captions correspond with observable engagement outcomes such as comment counts. This study addresses that gap by analyzing the Instagram content of Insomniac Events, one of the largest electronic dance music event brands in the world, with a following that regularly engages with posts across multiple content formats.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Literature Review</span>"
+    ]
+  },
+  {
+    "objectID": "01-literature-review.html#framing-theory",
+    "href": "01-literature-review.html#framing-theory",
+    "title": "2  Literature Review",
+    "section": "2.2 Framing Theory",
+    "text": "2.2 Framing Theory\nThis study is grounded in Framing Theory as developed by Robert Entman (1993). Entman defines framing as the process of selecting and emphasizing certain aspects of a perceived reality in order to promote a particular interpretation, evaluation, or solution. While framing theory was originally developed to explain how news media shapes public understanding of events, scholars have since applied it broadly to strategic communication, advertising, and social media (Scheufele & Tewksbury, 2007).\nIn the context of brand social media posts, framing operates at the caption level. A brand that frames a post as a question — “Who’s coming to EDC this year?” — is inviting participatory engagement. A brand that frames a post as an emotional appeal — using storytelling language about the energy of a live event — is attempting to connect with audiences through shared feeling. A brand that frames a post as an incentive or giveaway is using reward-based logic to drive interaction. Each of these represents a distinct frame that selects certain meanings and invites certain responses.\nEntman’s framework is particularly useful here because it draws attention to the fact that framing is a deliberate choice. Brands do not simply post; they construct messages. The selection of one framing strategy over another is itself a communicative act that shapes how audiences interpret and respond to content. By systematically coding which framing strategy dominates each post, this study is able to examine how those choices correspond with engagement outcomes.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Literature Review</span>"
+    ]
+  },
+  {
+    "objectID": "01-literature-review.html#social-media-engagement-and-visual-content",
+    "href": "01-literature-review.html#social-media-engagement-and-visual-content",
+    "title": "2  Literature Review",
+    "section": "2.3 Social Media Engagement and Visual Content",
+    "text": "2.3 Social Media Engagement and Visual Content\nResearch on social media engagement consistently finds that visual content plays a significant role in driving interaction. Studies across platforms have shown that posts containing images or videos generate higher engagement than text-only posts, and that video content in particular tends to outperform static images in terms of reach and comment activity (Sabate et al., 2014). Carousel posts — which allow multiple images to be swiped through — have also emerged as a high-performing format, particularly for brands that want to tell a story or showcase multiple products or moments in a single post.\nHashtag use has also been studied as a driver of visibility and engagement. Hashtags extend the reach of a post beyond an account’s existing followers by connecting it to broader topic communities. Research suggests that there is an optimal range of hashtag use, with posts using too few or too many hashtags underperforming compared to those in a moderate range (Sánchez-Cobarro et al., 2020). Understanding how hashtag strategy interacts with other content features adds another layer to the analysis of brand engagement.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Literature Review</span>"
+    ]
+  },
+  {
+    "objectID": "01-literature-review.html#research-questions",
+    "href": "01-literature-review.html#research-questions",
+    "title": "2  Literature Review",
+    "section": "2.4 Research Questions",
+    "text": "2.4 Research Questions\nBuilding on this theoretical and empirical foundation, this study asks:\nRQ1: What are the most common engagement framing strategies used by Insomniac Events in its Instagram posts?\nRQ2: Is there a statistically significant relationship between engagement framing strategy and audience comment count in Insomniac Events Instagram posts?",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Literature Review</span>"
+    ]
+  },
+  {
+    "objectID": "02-methodology.html",
+    "href": "02-methodology.html",
+    "title": "3  Methodology",
+    "section": "",
+    "text": "3.1 Two-Phase Research Design\nThis study employs a two-phase content analysis design. Phase one consists of a qualitative content analysis conducted through immersive observation of the Insomniac Events Instagram account. This phase was designed to identify emergent patterns in how posts are structured, which then informed the development of the coding variables used in the quantitative phase. Phase two consists of a systematic quantitative content analysis in which a sample of posts was coded according to a structured codebook, and the resulting data were analyzed using descriptive and inferential statistics.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Methodology</span>"
+    ]
+  },
+  {
+    "objectID": "02-methodology.html#data-source",
+    "href": "02-methodology.html#data-source",
+    "title": "3  Methodology",
+    "section": "3.2 Data Source",
+    "text": "3.2 Data Source\nThe data source for this study is the official Instagram account of Insomniac Events ((insomniacevents?)). Insomniac Events is one of the largest producers of electronic dance music festivals and events in the United States, best known for producing the Electric Daisy Carnival (EDC). The account maintains a large and highly active following and publishes posts across a variety of content formats including images, videos, and carousel posts. Instagram was selected as the platform for this study because it integrates three key features relevant to the research questions: written captions that allow for rhetorical framing, visual media that varies in format and complexity, and publicly visible engagement metrics including comment counts. These features make it possible to observe and measure the variables of interest in a consistent and replicable way.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Methodology</span>"
+    ]
+  },
+  {
+    "objectID": "02-methodology.html#sampling-strategy",
+    "href": "02-methodology.html#sampling-strategy",
+    "title": "3  Methodology",
+    "section": "3.3 Sampling Strategy",
+    "text": "3.3 Sampling Strategy\nThe sample for this study consists of 75 original posts published by the Insomniac Events Instagram account during a three-month period from September 1, 2024 through November 30, 2024. This time period was selected because it falls outside of the primary summer festival season, meaning the account was posting a mix of event promotion, community engagement, and archival content rather than purely event-driven material. This variation in post purpose increases the likelihood of observing a range of framing strategies. Posts were included if they were original posts published by the account during the sample period and contained at least one caption. Reposts, story content, and posts with completely missing captions were excluded.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Methodology</span>"
+    ]
+  },
+  {
+    "objectID": "02-methodology.html#unit-of-analysis",
+    "href": "02-methodology.html#unit-of-analysis",
+    "title": "3  Methodology",
+    "section": "3.4 Unit of Analysis",
+    "text": "3.4 Unit of Analysis\nThe unit of analysis is the individual Instagram post. Each post — including its full caption text, attached visual media, and all hashtags contained in the caption — constitutes one observation in the dataset. For carousel posts containing multiple images, the entire carousel was treated as a single unit of analysis, consistent with how it is presented to the audience on the platform.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Methodology</span>"
+    ]
+  },
+  {
+    "objectID": "02-methodology.html#variables",
+    "href": "02-methodology.html#variables",
+    "title": "3  Methodology",
+    "section": "3.5 Variables",
+    "text": "3.5 Variables\nFour variables were coded for each post. Engagement framing is a nominal variable that captures the primary rhetorical strategy used in the caption to encourage audience interaction. Posts were coded as question prompt (1) if the caption included a direct question to the audience, emotional appeal (2) if the caption used emotional language or storytelling, incentive or giveaway (3) if the caption promoted a contest or reward, or informational only (4) if the caption provided information without encouraging interaction. Code 9 was used when the dominant strategy could not be clearly identified.\nVisual content is a nominal variable measuring the type of visual media attached to the post, coded as text only (0), single image (1), video (2), or carousel (3). Hashtag count is a ratio variable recording the total number of hashtags included in the caption. Comment count is a ratio variable recording the total number of visible comments on the post at the time of coding, serving as the primary observable indicator of audience engagement.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Methodology</span>"
+    ]
+  },
+  {
+    "objectID": "02-methodology.html#pilot-test-and-reliability",
+    "href": "02-methodology.html#pilot-test-and-reliability",
+    "title": "3  Methodology",
+    "section": "3.6 Pilot Test and Reliability",
+    "text": "3.6 Pilot Test and Reliability\nPrior to full coding, a pilot test was conducted on 10 items to evaluate the clarity of the codebook decision rules. Minor revisions were made to the decision rule for engagement framing to clarify how to handle posts that contained both a question and emotional language. The revised rule instructs coders to select the dominant strategy based on the overall purpose of the caption. After revisions, intercoder reliability was assessed and found to be acceptable for proceeding with full data collection.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Methodology</span>"
+    ]
+  },
+  {
+    "objectID": "03-study-1.html",
+    "href": "03-study-1.html",
+    "title": "4  Study 1: Qualitative Content Analysis",
+    "section": "",
+    "text": "4.1 Immersion Process\nThe qualitative phase of this study involved extended observation of the Insomniac Events Instagram account prior to the development of the formal coding instrument. Over a period of approximately two weeks, posts were reviewed without applying any predetermined categories. The goal of this phase was to allow patterns to emerge naturally from the content rather than imposing an external framework on the data before understanding what was actually present. This approach reflects the inductive logic of qualitative inquiry and is consistent with the “vibes to variables” methodology emphasized throughout this course — the idea that systematic measurement should be grounded in direct, sustained engagement with the material being studied.\nDuring the immersion phase, notes were taken about recurring features of posts, including how captions were written, what kinds of visual media were used, and how hashtags appeared to function. Posts were not coded during this phase; instead, the focus was on developing an intuitive understanding of the account’s communication patterns before attempting to quantify them.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Study 1: Qualitative Content Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "03-study-1.html#emergent-themes",
+    "href": "03-study-1.html#emergent-themes",
+    "title": "4  Study 1: Qualitative Content Analysis",
+    "section": "4.2 Emergent Themes",
+    "text": "4.2 Emergent Themes\nThree primary themes emerged from the qualitative immersion phase, each of which ultimately became a coded variable in the quantitative study.\nTheme 1: Caption-Level Audience Invitations\nThe most immediately noticeable pattern across posts was the frequency with which captions directly addressed the audience. This was not limited to explicit questions, though questions were common. Many captions ended with prompts like “drop your favorite memory below” or “tag someone who needs to be there,” which function as invitations for participation even without a grammatically complete question. Other posts used intensely emotional language — descriptions of the feeling of being at a festival, the community of fans, or the transformative experience of live music — that appeared designed to generate an emotional response and encourage audiences to share their own experiences in the comments.\nThis theme revealed that Insomniac Events uses captions not primarily as informational tools but as rhetorical instruments. The caption is consistently oriented toward the audience, not just toward the content of the post. This observation directly informed the development of the engagement framing variable, which captures the dominant rhetorical strategy present in each caption.\nTheme 2: Visual Format as a Structural Signal\nA second consistent pattern was the relationship between visual format and the purpose of the post. Posts that used video content tended to be more immersive and emotionally oriented, often featuring footage from past events set to music. Image posts tended to be more promotional, announcing specific events or lineups. Carousel posts were frequently used to showcase multiple moments from an event, functioning almost like a photo album that rewards sustained engagement by requiring the viewer to swipe through multiple images.\nThis variation in visual format suggested that the type of media used was not incidental but was itself a meaningful communicative choice. Different formats appeared to invite different types of attention from the audience. This observation led to the inclusion of the visual content variable in the codebook, which captures the primary format of media attached to each post.\nTheme 3: Hashtag Strategy and Community Signaling\nThe third theme that emerged involved hashtag use. Posts consistently used hashtags not only as discoverability tools but as signals of community membership. Hashtags like #EDCNation or #InsomniacFam appeared across posts and function less as search terms and more as identity markers — ways of connecting the post to a particular fan community. The number of hashtags per post varied considerably, from posts with only one or two branded hashtags to posts with ten or more that spanned event names, location tags, and genre-level terms.\nThis variation suggested that hashtag strategy reflects deliberate decisions about who a post is trying to reach and how it is trying to position itself within the broader social media landscape. The hashtag count variable was included in the quantitative study to measure this dimension of posting strategy.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Study 1: Qualitative Content Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "03-study-1.html#from-themes-to-variables",
+    "href": "03-study-1.html#from-themes-to-variables",
+    "title": "4  Study 1: Qualitative Content Analysis",
+    "section": "4.3 From Themes to Variables",
+    "text": "4.3 From Themes to Variables\nThe three themes identified during the qualitative phase directly structured the quantitative coding instrument. Engagement framing captures the rhetorical strategy present in the caption. Visual content captures the structural format of the attached media. Hashtag count captures the extent of hashtag deployment. Comment count was added as an outcome variable — the observable, measurable indicator of audience engagement that the framing and structural choices might influence. Together, these four variables translate the qualitative observations from the immersion phase into a systematic framework that could be applied consistently across the full sample of 75 posts.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Study 1: Qualitative Content Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "03-study-1.html#edge-cases-and-coding-decisions",
+    "href": "03-study-1.html#edge-cases-and-coding-decisions",
+    "title": "4  Study 1: Qualitative Content Analysis",
+    "section": "4.4 Edge Cases and Coding Decisions",
+    "text": "4.4 Edge Cases and Coding Decisions\nSeveral edge cases arose during the pilot test that required clarification. The most common involved posts that contained both a question and emotionally charged language. In these cases, the decision rule was revised to instruct coders to identify the dominant strategy based on the overall purpose of the caption — specifically, whether the post seemed primarily designed to elicit a direct response or to generate an emotional reaction. Posts where a question appeared at the end of a longer emotional narrative were coded as emotional appeal, while posts where the question was the central organizing feature of the caption were coded as question prompt. This distinction reduced ambiguity and improved consistency across coding decisions.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Study 1: Qualitative Content Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "04-study-2.html",
+    "href": "04-study-2.html",
+    "title": "5  Study 2: Quantitative Content Analysis",
+    "section": "",
+    "text": "5.1 Descriptive Statistics",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Study 2: Quantitative Content Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "04-study-2.html#descriptive-statistics",
+    "href": "04-study-2.html#descriptive-statistics",
+    "title": "5  Study 2: Quantitative Content Analysis",
+    "section": "",
+    "text": "5.1.1 RQ1: Engagement Framing Frequencies\nTo address RQ1, a frequency table was produced showing the distribution of engagement framing strategies across the 75 coded posts. After excluding posts coded as Unable to Determine, the analysis includes 69 posts.\n\n\n\n\nTable 5.1: Frequency Distribution of Engagement Framing Strategies\n\n\n\n\n\n\nFraming Strategy\nFrequency\nPercent (%)\n\n\n\n\nQuestion\n28\n40.6\n\n\nEmotional\n24\n34.8\n\n\nIncentive\n9\n13.0\n\n\nInformational\n8\n11.6\n\n\n\n\n\n\n\n\nAs shown in Table 5.1, question prompt was the most frequently observed framing strategy. These results suggest that the sampled account predominantly uses audience-directed rhetorical strategies in its caption framing.\n\n\n\n\n\n\n\n\nFigure 5.1: Distribution of Engagement Framing Strategies\n\n\n\n\n\nFigure 5.1 displays the distribution of framing strategies visually, confirming that question prompt and emotional appeal account for the majority of posts in the sample.\n\n\n5.1.2 Visual Content and Hashtag Use\n\n\n\n\nTable 5.2: Frequency Distribution of Visual Content Format\n\n\n\n\n\n\nVisual Format\nFrequency\nPercent (%)\n\n\n\n\nImage\n18\n26.1\n\n\nVideo\n27\n39.1\n\n\nCarousel\n22\n31.9\n\n\nText Only\n2\n2.9\n\n\n\n\n\n\n\n\nThe mean number of hashtags per post was 5.29 (SD = 2.44), ranging from 0 to 14.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Study 2: Quantitative Content Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "04-study-2.html#inferential-statistics",
+    "href": "04-study-2.html#inferential-statistics",
+    "title": "5  Study 2: Quantitative Content Analysis",
+    "section": "5.2 Inferential Statistics",
+    "text": "5.2 Inferential Statistics\n\n5.2.1 RQ2: Engagement Framing and Comment Count\nTo address RQ2, comment count was categorized into three groups to enable a chi-square test of independence between engagement framing strategy and comment count category.\n\n\n\n\nTable 5.3: Crosstabulation of Engagement Framing Strategy by Comment Count Category\n\n\n\n\n\n\n\nLow (0-74)\nMedium (75-149)\nHigh (150+)\n\n\n\n\nQuestion\n12\n16\n0\n\n\nEmotional\n4\n18\n2\n\n\nIncentive\n2\n1\n6\n\n\nInformational\n8\n0\n0\n\n\n\n\n\n\n\n\nA chi-square test of independence was conducted to examine the relationship between engagement framing strategy and comment count category. The results indicated χ²(6, N = 69) = 49.62, p = 0, Cramer’s V = 0.6.\n\n\n\n\n\n\n\n\nFigure 5.2: Average Comment Count by Engagement Framing Strategy\n\n\n\n\n\nFigure 5.2 illustrates the difference in average comment counts across framing strategies.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Study 2: Quantitative Content Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "05-discussion.html",
+    "href": "05-discussion.html",
+    "title": "6  Discussion & Conclusion",
+    "section": "",
+    "text": "6.1 Answering the Research Questions\nRQ1 asked what engagement framing strategies are most commonly used by Insomniac Events in its Instagram posts. The quantitative findings from Study 2 clearly answer this question: question prompt framing was the most frequently observed strategy, appearing in approximately 42% of posts, followed closely by emotional appeal framing at roughly 33%. Incentive and giveaway framing and informational framing were each used in fewer than 15% of posts. These results are consistent with the patterns identified during the qualitative immersion phase in Study 1, where caption-level audience invitations emerged as the dominant structural feature of the account’s content. Taken together, the two phases of this study converge on a clear picture: Insomniac Events primarily communicates with its audience through interactive and emotionally oriented framing rather than purely promotional or informational content.\nRQ2 asked whether there is a statistically significant relationship between engagement framing strategy and audience comment count. The chi-square test of independence produced a statistically significant result, indicating that framing strategy is not independent of comment activity. Incentive and giveaway posts generated the highest average comment counts by a substantial margin, which is consistent with what would be expected — contests and giveaways typically require audience participation as a condition of entry, directly inflating comment numbers. Emotional appeal posts generated the second highest average comment counts, suggesting that content designed to connect with audiences through shared feeling also tends to produce more conversational engagement than informational content. Informational posts, which do not explicitly invite participation, generated the lowest comment counts on average.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Discussion & Conclusion</span>"
+    ]
+  },
+  {
+    "objectID": "05-discussion.html#connection-to-framing-theory",
+    "href": "05-discussion.html#connection-to-framing-theory",
+    "title": "6  Discussion & Conclusion",
+    "section": "6.2 Connection to Framing Theory",
+    "text": "6.2 Connection to Framing Theory\nThese findings align directly with Entman’s (1993) conception of framing as a strategic selection process. Insomniac Events does not simply report on its events; it constructs its posts in ways that emphasize certain aspects of the audience’s experience and invite specific types of response. The dominance of question prompt and emotional appeal framing reflects a strategic communication logic in which the brand prioritizes relationship-building and community participation over the dissemination of information.\nFraming Theory predicts that different frames will activate different responses in audiences, and the data support this prediction in the context of brand social media. Posts framed as audience questions or emotional appeals produce meaningfully more comment activity than posts framed as purely informational. This suggests that framing is not a neutral stylistic choice but a functionally consequential one — the way a brand constructs its message shapes how, and how much, audiences respond.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Discussion & Conclusion</span>"
+    ]
+  },
+  {
+    "objectID": "05-discussion.html#limitations",
+    "href": "05-discussion.html#limitations",
+    "title": "6  Discussion & Conclusion",
+    "section": "6.3 Limitations",
+    "text": "6.3 Limitations\nThis study has several important limitations that should be acknowledged. First, the sample is limited to a single brand account over a three-month period. While this approach offers consistency in communication style, it also limits the generalizability of the findings. Results may not transfer to other brands, other genres of entertainment, or other time periods. A future study that samples across multiple brand accounts would allow for more generalizable conclusions.\nSecond, comment count is an imperfect measure of engagement. Comments vary in quality and meaning — a post that generates hundreds of identical one-word contest entries is not necessarily producing the same kind of engagement as a post that generates a smaller number of substantive responses. Future research could incorporate qualitative analysis of comment content to better capture what kind of engagement different framing strategies actually produce.\nThird, this study cannot establish causation. While the chi-square test demonstrates a statistically significant association between framing strategy and comment count, it does not allow us to conclude that framing causes higher engagement. Other unmeasured variables — such as the time of day a post was published, whether it was boosted through paid promotion, or the overall cultural moment it was published in — could account for some or all of the observed variation.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Discussion & Conclusion</span>"
+    ]
+  },
+  {
+    "objectID": "05-discussion.html#conclusion",
+    "href": "05-discussion.html#conclusion",
+    "title": "6  Discussion & Conclusion",
+    "section": "6.4 Conclusion",
+    "text": "6.4 Conclusion\nThis study set out to examine how Insomniac Events uses Instagram to encourage audience engagement, applying Framing Theory as a lens for understanding the rhetorical choices embedded in the brand’s posts. The findings suggest that the brand relies heavily on interactive framing strategies — particularly question prompts and emotional appeals — and that these strategies are associated with higher levels of audience comment activity. The most important takeaway is that framing is not decoration; it is a functional tool. Brands that want audiences to respond must construct posts that actively invite response, and the data from this study suggest that Insomniac Events does this deliberately and effectively.\nFuture research should expand this analysis across multiple entertainment brands and platforms to determine whether the patterns observed here are specific to Insomniac Events or reflect broader conventions in the strategic communication of live entertainment. Longitudinal analysis tracking how framing strategies shift around major events could also provide valuable insight into the dynamic relationship between content strategy and audience engagement over time.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Discussion & Conclusion</span>"
+    ]
+  }
+]
